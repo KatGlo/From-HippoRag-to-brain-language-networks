@@ -12,10 +12,10 @@ In this project, we apply the HippoRAG framework to analyze brain language netwo
 - **Text Cleaning and Preparation**: Functions to clean and normalize text data, ensuring consistency and readability.
 - **Knowledge Base Preparation**: Splitting documents into manageable chunks to create an efficient knowledge base for retrieval tasks.
 - **Embedding and Indexing**: Utilizing the SentenceTransformer model to encode the knowledge base and employing FAISS for efficient similarity search.
-- **Training Data Preparation**: Generating training data by pairing queries with relevant contexts and answers, facilitating effective model training.
+- **Training Data Preparation**: Generating training data by pairing queries with relevant contexts and answers.
 - **Context Retrieval**: Implementing functions to retrieve pertinent contexts based on input queries, enhancing the model's response accuracy.
+- **Answer Generation**: Generating answers with the `meta-llama/Llama-Vision-Free` model through the Together API, with and without the retrieved context, to compare both setups.
 - **Evaluation Metrics**: Calculating F1 Score, Precision, and Recall to assess the performance of the model's predictions.
-- **Model Training**: Training the HippoRAG framework using the prepared training data to improve its retrieval and generation capabilities.
 
 ## Project context and contributions
 
